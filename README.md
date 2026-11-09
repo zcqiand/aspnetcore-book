@@ -20,7 +20,7 @@
 
 | 仓库名 | 说明 |
 | :--- | :--- |
-| [saas-identity-platform-aspnetcore](https://github.com/zcqiand/saas-identity-platform-aspnetcore) @ v0.3.33-20260928 | 基于 ASP.NET Core 8.0 / .NET 8.0 / C# 12 的 SaaS 多租户统一身份认证平台，覆盖多租户、成员与角色菜单、OAuth/OIDC 客户端管理与登录防护 |
+| [saas-identity-platform-aspnetcore](https://github.com/zcqiand/saas-identity-platform-aspnetcore) @ v0.3.33-20260928 | 基于 ASP.NET Core 8.0 / .NET 8.0 / C# 12 的 SaaS 多租户多应用身份平台，覆盖多租户、成员与角色菜单、OAuth/OIDC 客户端管理与登录防护 |
 | [lab-management-system-aspnetcore](https://github.com/zcqiand/lab-management-system-aspnetcore) @ v0.2.32-20260928 | 基于 ASP.NET Core 8.0 / .NET 8.0 / C# 12 的建筑工程实验室管理系统贯穿项目，覆盖认证、合同、目录字典与汇总报表等业务模块 |
 
 > 配套案例仓库为独立可跑工程，已冻结 tag，含完整测试与 CI，clone 即跑。
