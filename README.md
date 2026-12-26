@@ -1,56 +1,58 @@
-# ASP.NET Core 从入门到项目实践 - 代码清单
+# ASP.NET Core from Basics to Practice - Code Listings
 
-## 关于本书
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
-《ASP.NET Core 从入门到项目实践》是一本基线锁定 .NET 8 LTS（ASP.NET Core 8.0 / C# 12）的全景实战书：以 roadmap.sh ASP.NET Core 学习主线为骨架，带你从环境搭建一路走到生产部署，两个真实项目贯穿全书，每章代码可运行（学习路线对标，非官方合作出版物）。
+## About This Book
 
-全书 42 章，从中间件管道、依赖注入、EF Core 与 Web API 等核心机制讲起，依次落地 Identity/JWT/OIDC 认证授权体系与 xUnit/Testcontainers 单元+集成测试防线，再进入贯穿项目实战，走完性能压测、容器化、CI/CD 与可观测性的完整生产链路，收于微服务演进路线与 .NET Aspire 展望。你不需要 .NET 背景：具备任意一门后端语言基础即可开读，Java/Spring、Python 或前端背景的转轨工程师、想完成现代化的 .NET Framework 老兵、计算机在校生都适合；第 2 章语法对照与第 32 章概念映射专章帮 Spring Boot 等技术栈开发者平移已有经验，HTTP 与 SQL 的最小必备在第 4 章补齐，全书不从零教编程。
+"ASP.NET Core from Basics to Practice" is a comprehensive hands-on book pinned to the .NET 8 LTS baseline (ASP.NET Core 8.0 / C# 12): built on the roadmap.sh ASP.NET Core learning path as its skeleton, it takes you from environment setup all the way to production deployment, with two real projects running through the entire book and runnable code in every chapter (the learning path is aligned with, not an officially affiliated publication).
 
-## 本书特点
+Across 42 chapters, the book starts with core mechanisms such as the middleware pipeline, dependency injection, EF Core, and Web API, then implements the Identity/JWT/OIDC authentication and authorization system along with a unit and integration testing defense line built on xUnit/Testcontainers, before moving into the end-to-end project practice: the complete production pipeline of load testing, containerization, CI/CD, and observability, closing with a microservices evolution roadmap and an outlook on .NET Aspire. You do not need a .NET background: a foundation in any backend language is enough to start. It suits career-switching engineers from Java/Spring, Python, or frontend backgrounds, .NET Framework veterans aiming to modernize, and computer science students; the syntax comparison in Chapter 2 and the dedicated concept mapping in Chapter 32 help developers from Spring Boot and other stacks transfer their existing experience, and the minimal essentials of HTTP and SQL are covered in Chapter 4. The book does not teach programming from scratch.
 
-**第一，版本基线锁定 .NET 8 LTS。** 所有示例基于 .NET 8 LTS（ASP.NET Core 8.0 / C# 12）写作，正文不因版本迭代快速过时，.NET 9/10 的变化以增量专栏呈现。
+## What Makes This Book Different
 
-**第二，两个真实项目贯穿，「可运行」是工程承诺而非宣传语。** 认证能力落在 saas-identity-platform-aspnetcore，全栈贯穿项目落在 lab-management-system-aspnetcore，案例仓均已冻结 tag，clone 即跑。
+**First, the version baseline is pinned to .NET 8 LTS.** All examples are written against .NET 8 LTS (ASP.NET Core 8.0 / C# 12), so the main text does not become outdated quickly with version releases; changes in .NET 9/10 are presented in incremental sidebars.
 
-**第三，决策表驱动的选型教学。** 中间件 vs 过滤器、EF Core vs Dapper、cookie vs JWT——每处关键取舍都给决策表，教你在什么场景选什么方案。
+**Second, two real projects run through the book, and "runnable" is an engineering commitment, not a slogan.** Authentication capabilities live in saas-identity-platform-aspnetcore, the end-to-end full-stack project lives in lab-management-system-aspnetcore, and both case repositories have frozen tags — clone and run.
 
-**第四，完整生产链路收尾。** 卷五走完压测数据、容器化、CI/CD 与故障演练，交付一个容器化、可观测、可回滚的真实系统，并给出向微服务演进的路线。
+**Third, decision-table-driven technology selection.** Middleware vs. filters, EF Core vs. Dapper, cookie vs. JWT — every key trade-off comes with a decision table that teaches you which option to choose in which scenario.
 
-## 案例仓库
+**Fourth, the book closes with the full production pipeline.** Volume 5 covers load-test data, containerization, CI/CD, and fault drills, delivering a real system that is containerized, observable, and rollback-ready, along with a roadmap toward microservices.
 
-| 仓库名 | 说明 |
+## Case Repositories
+
+| Repository | Description |
 | :--- | :--- |
-| [saas-identity-platform-aspnetcore](https://github.com/zcqiand/saas-identity-platform-aspnetcore) @ v0.3.33-20260928 | 基于 ASP.NET Core 8.0 / .NET 8.0 / C# 12 的 SaaS 多租户多应用身份平台，覆盖多租户、成员与角色菜单、OAuth/OIDC 客户端管理与登录防护 |
-| [lab-management-system-aspnetcore](https://github.com/zcqiand/lab-management-system-aspnetcore) @ v0.2.32-20260928 | 基于 ASP.NET Core 8.0 / .NET 8.0 / C# 12 的建筑工程实验室管理系统贯穿项目，覆盖认证、合同、目录字典与汇总报表等业务模块 |
+| [saas-identity-platform-aspnetcore](https://github.com/zcqiand/saas-identity-platform-aspnetcore) @ v0.3.33-20260928 | SaaS multi-tenant multi-app identity platform built on ASP.NET Core 8.0 / .NET 8.0 / C# 12, covering multi-tenancy, members and role menus, OAuth/OIDC client management, and login protection |
+| [lab-management-system-aspnetcore](https://github.com/zcqiand/lab-management-system-aspnetcore) @ v0.2.32-20260928 | Construction-engineering lab management system built on ASP.NET Core 8.0 / .NET 8.0 / C# 12, the end-to-end project covering business modules such as authentication, contracts, catalog dictionaries, and summary reports |
 
-> 配套案例仓库为独立可跑工程，已冻结 tag，含完整测试与 CI，clone 即跑。
+> The companion case repositories are stand-alone runnable projects with frozen tags, complete tests and CI included — clone and run.
 
-## 代码清单说明
+## About the Code Listings
 
-本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
+All code listings in this book are collected in this directory, corresponding to the "代码清单 N-M" (Listing N-M) caption blocks in the manuscript.
 
-### 运行环境
+### Environment
 
 ```bash
-# 环境要求：.NET 8 SDK（案例仓库为 ASP.NET Core 8.0 / C# 12 工程，本书清单与之同版本）
+# Environment requirement: .NET 8 SDK (the case repositories are ASP.NET Core 8.0 / C# 12 projects; the listings in this book use the same version)
 dotnet --list-sdks
-# 克隆案例仓库、切到冻结 tag 后还原依赖并启动（以实验室管理系统为例）
+# Clone the case repository, check out the frozen tag, restore dependencies, and run (using the lab management system as an example)
 git clone https://github.com/zcqiand/lab-management-system-aspnetcore.git
 cd lab-management-system-aspnetcore && git checkout v0.2.32-20260928
 dotnet restore
 dotnet run --project src
-# 运行单个清单文件：清单多为案例仓实码摘录，建议放回所属工程运行；独立控制台类清单可新建工程验证
+# Run a single listing file: most listings are excerpts of real code from the case repositories, so running them back in their project is recommended; stand-alone console listings can be verified in a new project
 dotnet new console -o demo
-# 将清单代码替换 demo/Program.cs 后执行
+# Replace demo/Program.cs with the listing code, then run
 dotnet run --project demo
-# 运行工程自带测试
+# Run the project's built-in tests
 dotnet test
 ```
 
-### 目录结构
+### Directory Structure
 
 ```
 src/
-├── 代码清单1-* … 代码清单42-*   # 第 1-42 章，共 245 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
-└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+├── 代码清单1-* … 代码清单42-*   # Chapters 1-42, 245 listing files in total (named 「代码清单N-M_ 描述.扩展名」, i.e. ListingN-M_description.ext)
+└── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```
