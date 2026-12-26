@@ -53,6 +53,6 @@ dotnet test
 
 ```
 src/
-├── 代码清单1-* … 代码清单42-*   # Kapitel 1-42, insgesamt 245 Listing-Dateien (benannt als 「代码清单N-M_ 描述.扩展名」, d. h. ListingN-M_description.ext)
+├── 代码清单1-* … 代码清单42-*   # Kapitel 1-42, insgesamt 189 Listing-Dateien (benannt als 「代码清单N-M_ 描述.扩展名」, d. h. ListingN-M_description.ext)
 └── extracted_code_manifest.json   # Index aller Listings (title/lang/chapter_file/line/extracted_file/source)
 ```

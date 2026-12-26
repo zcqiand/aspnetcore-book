@@ -53,6 +53,6 @@ dotnet test
 
 ```
 src/
-├── 代码清单1-* … 代码清单42-*   # 第 1-42 章、合計 245 個のリストファイル（命名「代码清单N-M_ 描述.扩展名」）
+├── 代码清单1-* … 代码清单42-*   # 第 1-42 章、合計 189 個のリストファイル（命名「代码清单N-M_ 描述.扩展名」）
 └── extracted_code_manifest.json   # 全リストのインデックス（title/lang/chapter_file/line/extracted_file/source）
 ```
